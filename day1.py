@@ -1,6 +1,6 @@
 #syntax-protocol or sets of rule by whic we do coding 
 #grammer of programming language
-print("hello") #message display garni
+print("hello bipana") #message display garni
 #comment is a part of coding that will not be executed
 #single line comment using(#)
 
